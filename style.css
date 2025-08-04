@@ -1,0 +1,89 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: #f9f9f9;
+    padding: 20px;
+}
+
+header{
+    text-align: center;
+}
+
+#h2{
+    text-align: center;
+}
+
+/*Table Styling */
+.table-custom {
+    width: 100%;
+    border-collapse: collapse; /* Removes extra spacing between borders */
+    min-width: 600px;
+    background: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    overflow-x: auto;
+    border-radius: 8px;
+}
+
+/* Table Header */
+.table-custom thead {
+    background-color: #007BFF;
+    color: white;
+    font-weight: 500;
+}
+
+.table-custom th, 
+.table-custom td {
+    padding: 14px 16px; /* Spacing inside cells */
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.table-custom th[scope="row"] {
+    text-align: left;
+    background-color: #f8f9fa;
+    font-weight: 500;
+}
+
+/* Alternating Row Colors */
+.table-custom tbody tr:nth-child(even) {
+    background-color: #f2f7ff;
+}
+
+/*  Hover Effect */
+.table-custom tbody tr:hover {
+    background-color: #e9f2ff;
+    transition: 0.2s;
+}
+
+/*  Tick & Cross Colors */
+.tick {
+    color: green;
+    font-weight: bold;
+}
+
+.cross {
+    color: red;
+    font-weight: bold;
+}
+
+/*  Responsive: Horizontal Scroll for small screens */
+.table-container {
+    overflow-x: auto;
+}
+
+@media (max-width: 768px) {
+    .table-custom th,
+    .table-custom td {
+        padding: 10px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 500px) {
+    .table-custom {
+        font-size: 13px;
+        min-width: 500px;
+    }
+}
